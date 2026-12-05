@@ -2,8 +2,10 @@
 
 [![CI](https://github.com/joaofrancowork/lead-scoring-ml/actions/workflows/ci.yml/badge.svg)](https://github.com/joaofrancowork/lead-scoring-ml/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-black)
-![Coverage](https://img.shields.io/badge/coverage-99%25-black)
 ![License](https://img.shields.io/badge/license-MIT-black)
+
+> **Origin.** Started from a question at [ELEVA](https://www.eleva-ai.pt): which leads should a two-person team call first? Built on a public dataset so the results can be checked.
+> Built in November 2026 with Claude Code as a pair programmer: I set the problem, design and evaluation, reviewed the code and ran every experiment on my own machine. Open [issues](https://github.com/joaofrancowork/lead-scoring-ml/issues) list what comes next.
 
 **Which leads should a small sales team call first?** A classical ML pipeline with
 scikit-learn, from raw data to a calibrated scoring API. Experiments are tracked in MLflow,
